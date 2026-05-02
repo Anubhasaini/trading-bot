@@ -1,0 +1,4 @@
+INFO:root:Order Success: {'orderId': 12345, 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 'market price'}
+INFO:root:Order Success: {'orderId': 12345, 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 60000.0}
+INFO:root:Order Success: {'orderId': 12345, 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 'market price'}
+INFO:root:Order Success: {'orderId': 12345, 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 60000.0}
